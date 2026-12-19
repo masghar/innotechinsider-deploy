@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://innotechinsider.com/ai-models/gemini-helium-benchmarks-vals-ai-costs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InnotechInsider</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:00:20.304Z</news:publication_date>
+      <news:title>Gemini Helium Cuts Enterprise Inference Costs 40% in Vals AI Tests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://innotechinsider.com/future-tech/edge-silicon-commoditizes-fitness-trackers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InnotechInsider</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:14:52.720Z</news:publication_date>
+      <news:title>Low-Power Edge Silicon Erases the Premium Fitness Tracker Advantage</news:title>
+    </news:news>
+  </url>
+</urlset>
